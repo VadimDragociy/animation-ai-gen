@@ -1,0 +1,16 @@
+torch==2.4.1
+torchvision
+accelerate>=0.31.0
+transformers>=4.55.0
+diffusers
+gguf>=0.2.0
+huggingface_hub
+imageio
+ftfy
+peft>=0.6.0
+imageio[ffmpeg]
+opencv-python
+numpy<2.0
+timm
+aiohttp
+segment_anything
